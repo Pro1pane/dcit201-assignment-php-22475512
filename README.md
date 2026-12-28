@@ -4,7 +4,7 @@ Student ID: 22475512
 Course: DCIT201
 Language: PHP
 
-GitHub Repository: [PASTE YOUR GITHUB REPOSITORY LINK HERE]
+GitHub Repository: https://github.com/Pro1pane/dcit201-assignment-php-22475512.git
 
 Introduction
 
@@ -279,5 +279,3 @@ AI Usage Declaration
 AI tools were used during this assignment to explain PHP OOP concepts, assist with code development, identify programming errors and improve understanding of the assignment requirements.
 
 All code was reviewed and tested as part of the assignment work and to get a better READM.md
-
-https://github.com/Pro1pane/dcit201-assignment-php-22475512.git
