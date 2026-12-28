@@ -5,7 +5,7 @@ declare(strict_types=1);
 
 // Name: Jonathan Kwaku Boye Yonnison
 // Student ID: 22475512 
-// Question: 1 -Polymorphism
+// Question: 3 -Polymorphism
 
 require_once "Network.php";
 require_once "PaymentMethod.php";
